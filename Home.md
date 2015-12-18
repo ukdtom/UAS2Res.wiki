@@ -16,3 +16,8 @@ Commit your changes with an appropriate descrition.
 Send a Pull Request for your changes to be merged into the master-branch.
 Once the changes have been reviewed, they will be merged and your plugin will appear in the UnSupported AppStore. Please keep in mind for future development that, since the AppStore pulls updates directly from your plugins git repository that until any code changes are tested, it is best to work in a branch other than 'master'.
 As a general rule, we suggest that channels be designated to work on all Plex clients unless there are known issues with a particular client-type. This will decrease users' reliance on the "Disable Capability Checking" option which otherwise opens the door for them to have more troubles with other channels (both official and unofficial). To make sure all clients are supported, just set the string value for the "PlexClientPlatforms" key to "*" in your plugin's Info.plist.
+
+## Credits
+Without any doubt, all credits for this goes to [mikedm139](https://github.com/mikedm139/), since he wrote the original UAS
+
+Happy Plexing
