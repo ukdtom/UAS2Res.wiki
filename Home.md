@@ -19,7 +19,7 @@ Once the changes have been reviewed, they will be merged and your plugin will ap
 As a general rule, we suggest that channels be designated to work on all Plex clients unless there are known issues with a particular client-type. This will decrease users' reliance on the "Disable Capability Checking" option which otherwise opens the door for them to have more troubles with other channels (both official and unofficial). To make sure all clients are supported, just set the string value for the "PlexClientPlatforms" key to "*" in your plugin's Info.plist.
 
 **Note**
-In order to accept a PR, you have to fill out the support url link with a valid link, that points towards a thread with a name of: "[REL] your channel title"
+In order to accept a PR, you have to fill out the support url link with a valid link, that points towards a thread with a name of: "[REL] your channel title". This thread has to be located in the [Plex Channels Forum](https://forums.plex.tv/categories/plex-channels)
 
 Reason for doing this, is to avoid our support thread for getting flooded with support questions about your channel
 
