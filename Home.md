@@ -8,8 +8,8 @@ The UnSupported AppStore is a plugin running under the [WebTools bundle](https:/
 ## Adding or removing to this repository
 If you have authored a plugin and would like for it to appear in the UnSupported AppStore plugin, follow these instructions:
 
-* Start by making sure, that your work will install, when doing a manual install from within WebTools/UAS
 * Setup a git repository (github.com) for your plugin.
+* Check that your work will install, when doing a manual install from within WebTools/UAS
 * Fork the repository for the [UAS2Res](https://github.com/ukdtom/UAS2Res).
 * Edit the plugin_details.json file in /Contents/Resources/ to add the necessary info about your plugin.
 * Add a copy of the icon for your plugin to the /Contents/Resources/ folder. Make sure it has a unique name, i.e. not the standard icon-default.png.
