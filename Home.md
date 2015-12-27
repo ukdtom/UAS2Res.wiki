@@ -11,10 +11,24 @@ If you have authored a plugin and would like for it to appear in the UnSupported
 * Setup a git repository (github.com) for your plugin.
 * Check that your work will install, when doing a manual install from within WebTools/UAS
 * Fork the repository for the [UAS2Res](https://github.com/ukdtom/UAS2Res).
-* Edit the plugin_details.json file in /Contents/Resources/ to add the necessary info about your plugin.
+* Edit the plugin_details.json file in /Contents/Resources/ to add the necessary info about your plugin. 
 * Add a copy of the icon for your plugin to the /Contents/Resources/ folder. Make sure it has a unique name, i.e. not the standard icon-default.png.
 * Commit your changes with an appropriate description.
 * Send a Pull Request for your changes to be merged into the master-branch.
+
+**Note:**
+Currently active categories/types for bundles are:
+* Adult
+* Agent
+* Application
+* Metadata Agent
+* Music
+* Pictures
+* Social
+* Subtitles
+* Video
+
+Even though the UAS will dynamically read the categories, we **urge** you if possible to stay with above categories
 
 Once the changes have been reviewed, they will be merged and your plugin will appear in the UnSupported AppStore. Please keep in mind for future development that, since the AppStore pulls updates directly from your plugins git repository that until any code changes are tested, it is best to work in a branch other than 'master'.
 As a general rule, we suggest that channels be designated to work on all Plex clients unless there are known issues with a particular client-type. This will decrease users' reliance on the "Disable Capability Checking" option which otherwise opens the door for them to have more troubles with other channels (both official and unofficial). To make sure all clients are supported, just set the string value for the "PlexClientPlatforms" key to "*" in your plugin's Info.plist.
