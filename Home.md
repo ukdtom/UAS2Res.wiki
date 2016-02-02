@@ -33,6 +33,21 @@ Even though the UAS will dynamically read the categories, we **urge** you if pos
 Once the changes have been reviewed, they will be merged and your plugin will appear in the UnSupported AppStore. Please keep in mind for future development that, since the AppStore pulls updates directly from your plugins git repository that until any code changes are tested, it is best to work in a branch other than 'master'.
 As a general rule, we suggest that channels be designated to work on all Plex clients unless there are known issues with a particular client-type. This will decrease users' reliance on the "Disable Capability Checking" option which otherwise opens the door for them to have more troubles with other channels (both official and unofficial). To make sure all clients are supported, just set the string value for the "PlexClientPlatforms" key to "*" in your plugin's Info.plist.
 
+## Details about the values in plugin_details.json
+* "title"             : The title of your channel
+* "bundle"            : The name of the bundle directory
+* "type"              : The type of the Channel. as a comma separated array, like: ["Metadata Agent", "Subtitles"]
+* "description"       : A description of your channel, like: "Metadata agent for anime movies and tv-shows"
+* "repo"              : URL to your Git
+* "branch"            : Future...For now, set to "master"
+* "DeleteCacheDir"    :	Can be either true or false. If true, then the "Plug-in Support/Cache/<BundleId>" directory 
+                        will be deleted during an upgrade
+* "DeleteDataDir"     : Can be either true or false. If true, then the "Plug-in Support/Data/<BundleId>" directory 
+                        will be deleted during an upgrade
+* "identifier"        : Identifier of the Channel, from your Info.plist file
+* "icon"              : Name of your icon
+* "supporturl"        :	The url to your support thread on Plex forums
+
 **Note**
 In order to accept a PR, you have to fill out the support url link with a valid link, that points towards a thread with a name of: "[REL] your channel title". This thread has to be located in the [Plex Channels Forum](https://forums.plex.tv/categories/plex-channels)
 
