@@ -55,6 +55,9 @@ Reason for doing this, is to avoid our support thread for getting flooded with s
 
 Also note, that when submitting a PR here, you also automatically accept, that your support thread **will** be added to this thread: [Find my Plug-In here for support](https://forums.plex.tv/discussion/96063) 
 
+## Opening [REL] Support form thread
+After your work has been accepted by UAS2, you should alter/edit your opening post to let your users know, that they can install via UAS2
+
 ## Credits
 Without any doubt, all credits for this goes to [mikedm139](https://github.com/mikedm139/), since he wrote the original UAS
 
