@@ -40,6 +40,9 @@ As a general rule, we suggest that channels be designated to work on all Plex cl
 * "description"       : A description of your channel, like: "Metadata agent for anime movies and tv-shows"
 * "repo"              : URL to your Git
 * "branch"            : Future...For now, set to "master"
+* "branches"          : This will allow user to select which branch to download
+                        Value like below, and first one will be the default:
+                       [{"name": "master", "label": "Stable"},{"name": "beta", "label": "Beta"}]
 * "DeleteCacheDir"    :	Can be either true or false. If true, then the "Plug-in Support/Cache/<BundleId>" directory 
                         will be deleted during an upgrade
 * "DeleteDataDir"     : Can be either true or false. If true, then the "Plug-in Support/Data/<BundleId>" directory 
