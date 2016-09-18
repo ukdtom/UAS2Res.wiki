@@ -56,7 +56,7 @@ In order to accept a PR, you have to fill out the support url link with a valid 
 
 Reason for doing this, is to avoid our support thread for getting flooded with support questions about your channel
 
-Also note, that when submitting a PR here, you also automatically accept, that your support thread **will** be added to this thread: [Find my Plug-In here for support](https://forums.plex.tv/discussion/96063) 
+Also note, that when submitting a PR here, you also automatically accept, that your support thread **will** be added to this thread: [Find my Plug-In here for support](https://forums.plex.tv/discussion/200017) 
 
 ## Opening [REL] Support forum thread
 After your work has been accepted by UAS2, you should alter/edit your opening post to let your users know, that they can install via UAS2
