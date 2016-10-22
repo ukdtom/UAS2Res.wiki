@@ -41,6 +41,7 @@ As a general rule, we suggest that channels be designated to work on all Plex cl
 * "description"       : A description of your channel, like: "Metadata agent for anime movies and tv-shows"
 * "repo"              : URL to your Git
 * "branch"            : Future...For now, set to "master"
+* "release"           : If this key is present, then branch and branches will be ignored, and instead the latest release will be downloaded. The value of this key MUST be the name of the zip-file to download, and the contents of the zip-file must match a regular branch, regarding depth of directories etc. To see an example,checkout Plex2CSV
 * "branches"          : This will allow user to select which branch to download. If missing, we fallback to branch setting. Value like this, and first one will be the default:
                        [{"name": "master", "label": "Stable"},{"name": "beta", "label": "Beta"}]
 * "DeleteCacheDir"    :	Can be either true or false. If true, then the "Plug-in Support/Cache/<BundleId>" directory 
