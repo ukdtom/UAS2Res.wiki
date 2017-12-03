@@ -56,7 +56,7 @@ As a general rule, we suggest that channels be designated to work on all Plex cl
 * "icon"              : Name of your icon
 * "supporturl"        :	The url to your support thread on Plex forums
 * "popupmsg"          : This msg. will be shown after a successful install. (See ExportTools for an example)
-* "manual"            : Link to a manual page, if you have one, like a Git Wiki. (See ExportTools for an example)
+* "manual"            : If present, then link to a manual page, if you have one, like a Git Wiki. (See ExportTools for an example)
 
 **Note**
 In order to accept a PR, you have to fill out the support url link with a valid link, that points towards a thread with a name of: "[REL] your channel title". This thread has to be located in the [Plex Channels Forum](https://forums.plex.tv/categories/plex-channels)
