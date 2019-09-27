@@ -1,5 +1,8 @@
 # Welcome to the UAS2Res wiki!
 
+# NOTE
+Since plugins are [going away](https://www.plex.tv/blog/subtitles-and-sunsets-big-improvements-little-housekeeping/) for Plex, we no longer accept new additions!!!!!
+
 This git is intended for Plex bundle developers, that wants to add their work to the "Unsupported Application Store".
 
 ## Note: We do **NOT** accept pull request, if your work covers one of the following:
